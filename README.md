@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+
+
 <!--
 **yejinchoi24/yejinchoi24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +16,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/farms/{yejinchoi24}"/>
+</a>
